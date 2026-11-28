@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "date": "2026-11-26T20:48:41+00:00",
+  "qdrant_before": "1.20.1",
+  "qdrant_after": "1.20.2",
+  "qdrant_client": "1.20.0",
+  "cpu_count": 12,
+  "machine": "Windows-11-10.0.26300-SP0"
+ },
+ "n_points": 40000,
+ "m": 16,
+ "k": 10,
+ "synthetic": false,
+ "runs": [
+  {
+   "server": "before",
+   "version": "1.20.1",
+   "ef_construct": 100,
+   "build_s": 23.791780200001085,
+   "largest_segment_points": 40000,
+   "search": [
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.9716,
+     "p50_ms": 15.773800001625204
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.9902000000000001,
+     "p50_ms": 15.905850003036903
+    }
+   ]
+  },
+  {
+   "server": "before",
+   "version": "1.20.1",
+   "ef_construct": 400,
+   "build_s": 19.533880700000736,
+   "largest_segment_points": 40000,
+   "search": [
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.9664,
+     "p50_ms": 15.885899996646913
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.9872000000000001,
+     "p50_ms": 16.01420000224607
+    }
+   ]
+  },
+  {
+   "server": "after",
+   "version": "1.20.2",
+   "ef_construct": 100,
+   "build_s": 36.448396600004344,
+   "largest_segment_points": 40000,
+   "search": [
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.9826,
+     "p50_ms": 16.30095000291476
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.994,
+     "p50_ms": 16.64024999990943
+    }
+   ]
+  },
+  {
+   "server": "after",
+   "version": "1.20.2",
+   "ef_construct": 400,
+   "build_s": 52.900452900001255,
+   "largest_segment_points": 40000,
+   "search": [
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.995,
+     "p50_ms": 16.230799999902956
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.9987999999999999,
+     "p50_ms": 18.632800001796568
+    }
+   ]
+  }
+ ]
+}

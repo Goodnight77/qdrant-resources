@@ -1,0 +1,5 @@
+qdrant_storage/
+data/*.parquet
+__pycache__/
+*.pyc
+.venv/

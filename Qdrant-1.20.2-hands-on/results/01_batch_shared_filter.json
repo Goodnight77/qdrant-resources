@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "date": "2026-11-26T14:52:58+00:00",
+  "qdrant_before": "1.20.1",
+  "qdrant_after": "1.20.2",
+  "qdrant_client": "1.20.0",
+  "cpu_count": 12,
+  "machine": "Windows-11-10.0.26300-SP0"
+ },
+ "n_points": 76424,
+ "filter_matches": 15160,
+ "rounds": 40,
+ "limit": 10,
+ "synthetic": false,
+ "rows": [
+  {
+   "mode": "shared_filter",
+   "batch_size": 1,
+   "before_p50_ms": 29.574100000900216,
+   "before_p95_ms": 34.6492250017036,
+   "after_p50_ms": 26.36960000018007,
+   "after_p95_ms": 32.754799998292576,
+   "speedup_p50": 1.1215225107964575
+  },
+  {
+   "mode": "shared_filter",
+   "batch_size": 6,
+   "before_p50_ms": 42.202750000797096,
+   "before_p95_ms": 52.34674999901467,
+   "after_p50_ms": 42.1510500000295,
+   "after_p95_ms": 51.35173999988178,
+   "speedup_p50": 1.0012265412312993
+  },
+  {
+   "mode": "shared_filter",
+   "batch_size": 16,
+   "before_p50_ms": 73.7500999985059,
+   "before_p95_ms": 89.98413499975868,
+   "after_p50_ms": 69.57639999927778,
+   "after_p95_ms": 93.03454500040971,
+   "speedup_p50": 1.059987294531931
+  },
+  {
+   "mode": "shared_filter",
+   "batch_size": 32,
+   "before_p50_ms": 121.42550000135088,
+   "before_p95_ms": 138.79819999783646,
+   "after_p50_ms": 114.91304999981367,
+   "after_p95_ms": 137.18805499738664,
+   "speedup_p50": 1.0566728496158424
+  },
+  {
+   "mode": "no_filter",
+   "batch_size": 1,
+   "before_p50_ms": 31.12295000028098,
+   "before_p95_ms": 35.24365500015846,
+   "after_p50_ms": 29.70554999774322,
+   "after_p95_ms": 34.499385001981864,
+   "speedup_p50": 1.0477149893755693
+  },
+  {
+   "mode": "no_filter",
+   "batch_size": 6,
+   "before_p50_ms": 47.6826499998424,
+   "before_p95_ms": 65.84115999739878,
+   "after_p50_ms": 47.91730000215466,
+   "after_p95_ms": 64.98862999887933,
+   "speedup_p50": 0.9951030211989884
+  },
+  {
+   "mode": "no_filter",
+   "batch_size": 16,
+   "before_p50_ms": 102.87495000011404,
+   "before_p95_ms": 133.68844500128031,
+   "after_p50_ms": 104.03314999894064,
+   "after_p95_ms": 126.4619000015955,
+   "speedup_p50": 0.9888670101901327
+  },
+  {
+   "mode": "no_filter",
+   "batch_size": 32,
+   "before_p50_ms": 148.65095000277506,
+   "before_p95_ms": 179.06620500016288,
+   "after_p50_ms": 145.45999999972992,
+   "after_p95_ms": 171.7919399985476,
+   "speedup_p50": 1.0219369586350273
+  }
+ ]
+}
