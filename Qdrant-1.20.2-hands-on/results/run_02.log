@@ -1,0 +1,20 @@
+before = Qdrant 1.20.1 (http://127.0.0.1:6333)
+after  = Qdrant 1.20.2 (http://127.0.0.1:7333)
+dataset: 40,000 base vectors + 500 queries, 1536 dims
+building on before (1.20.1) with ef_construct=100 ...
+building on before (1.20.1) with ef_construct=400 ...
+building on after (1.20.2) with ef_construct=100 ...
+building on after (1.20.2) with ef_construct=400 ...
+
+server  version  ef_construct  build s  largest segment  recall@10 ef=64  recall@10 ef=128  p50 ms ef=64  p50 ms ef=128
+------  -------  ------------  -------  ---------------  ---------------  ----------------  ------------  -------------
+before  1.20.1   100           23.8     40,000           0.9716           0.9902            15.77         15.91        
+before  1.20.1   400           19.5     40,000           0.9664           0.9872            15.89         16.01        
+after   1.20.2   100           36.4     40,000           0.9826           0.9940            16.30         16.64        
+after   1.20.2   400           52.9     40,000           0.9950           0.9988            16.23         18.63        
+
+which builder ran? check the server logs:
+  docker compose logs | grep "Finish main graph"   ->  "... with PiPNN" or "... with HNSW"
+
+saved results/02_hnsw_build.json
+demo02 exit=0
