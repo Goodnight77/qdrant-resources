@@ -19,6 +19,8 @@ updates:
       - "/FastEmbed-Cloud-Inference"
       - "/Multitenancy-Playbook"
       - "/Qdrant-1.19-hands-on"
+    # Only raise a minimum version when the current one no longer allows the update.
+    versioning-strategy: increase-if-necessary
     schedule:
       interval: "monthly"
     open-pull-requests-limit: 2
@@ -38,3 +40,6 @@ updates:
     schedule:
       interval: "monthly"
     open-pull-requests-limit: 2
+    ignore:
+      # Benchmarks and release demos pin the Qdrant version they were measured on.
+      - dependency-name: "qdrant/qdrant"
