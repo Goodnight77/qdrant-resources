@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "date": "2026-12-27T09:16:36+00:00",
+  "qdrant_after": "1.21.0",
+  "qdrant_client": "1.21.0",
+  "cpu_count": 2,
+  "machine": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39"
+ },
+ "n_points": 118601,
+ "n_queries": 400,
+ "n_queries_on_topic": 186,
+ "rounds": 5,
+ "query_terms_median": 182,
+ "query_terms_p95": 360,
+ "query_terms_max": 898,
+ "rows": [
+  {
+   "max_sparse_dims": null,
+   "kept_of_exact_top10": 1.0,
+   "query_weight_kept": 1.0,
+   "on_topic": 0.8150537634408603,
+   "p50_ms": 1.0882275,
+   "p95_ms": 1.5239050999999997,
+   "p99_ms": 1.8173303999999997
+  },
+  {
+   "max_sparse_dims": 128,
+   "kept_of_exact_top10": 0.7859999999999999,
+   "query_weight_kept": 0.7987969750205209,
+   "on_topic": 0.8241935483870968,
+   "p50_ms": 0.519825,
+   "p95_ms": 0.8794981499999998,
+   "p99_ms": 0.9352988299999999
+  },
+  {
+   "max_sparse_dims": 64,
+   "kept_of_exact_top10": 0.62375,
+   "query_weight_kept": 0.5091536025322815,
+   "on_topic": 0.8161290322580645,
+   "p50_ms": 0.271654,
+   "p95_ms": 0.31843414999999997,
+   "p99_ms": 0.35760906
+  },
+  {
+   "max_sparse_dims": 32,
+   "kept_of_exact_top10": 0.517,
+   "query_weight_kept": 0.30607013591670446,
+   "on_topic": 0.8064516129032258,
+   "p50_ms": 0.1987025,
+   "p95_ms": 0.22292964999999998,
+   "p99_ms": 0.23438784000000001
+  },
+  {
+   "max_sparse_dims": 16,
+   "kept_of_exact_top10": 0.44275000000000003,
+   "query_weight_kept": 0.1815482529147107,
+   "on_topic": 0.7838709677419354,
+   "p50_ms": 0.173856,
+   "p95_ms": 0.18996454999999998,
+   "p99_ms": 0.20158146999999998
+  },
+  {
+   "max_sparse_dims": 8,
+   "kept_of_exact_top10": 0.36524999999999996,
+   "query_weight_kept": 0.10649708409185343,
+   "on_topic": 0.7634408602150538,
+   "p50_ms": 0.162405,
+   "p95_ms": 0.17693279999999997,
+   "p99_ms": 0.18380893
+  }
+ ]
+}

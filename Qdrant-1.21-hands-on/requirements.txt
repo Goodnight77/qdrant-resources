@@ -1,0 +1,5 @@
+qdrant-client>=1.21,<1.22
+numpy
+scikit-learn
+wordllama
+tokenizers<1  # wordllama 0.4 breaks on tokenizers 1.x

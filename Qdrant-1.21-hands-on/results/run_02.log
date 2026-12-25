@@ -1,0 +1,41 @@
+after = Qdrant 1.21.0 (http://127.0.0.1:7333)
+corpus: 118,601 news articles
+
+weight sweep, weights = [dense, sparse]:
+weights     MRR@10 tuning half  MRR@10 test half                 
+----------  ------------------  ---------------------------------
+[0.0, 1.0]  0.2986              0.3075                           
+[0.1, 0.9]  0.3083              0.3230                           
+[0.2, 0.8]  0.3220              0.3380                           
+[0.3, 0.7]  0.3318              0.3475                           
+[0.4, 0.6]  0.3361              0.3516                           
+[0.5, 0.5]  0.3422              0.3548  <-- picked on tuning half
+[0.6, 0.4]  0.3343              0.3477                           
+[0.7, 0.3]  0.3282              0.3330                           
+[0.8, 0.2]  0.3208              0.3178                           
+[0.9, 0.1]  0.3062              0.2994                           
+[1.0, 0.0]  0.2894              0.2856                           
+
+all methods on the test half:
+method            MRR@10  hit@10
+----------------  ------  ------
+dense only        0.2856  0.5040
+sparse only       0.3073  0.5200
+RRF               0.3305  0.5600
+DBSF, no weights  0.3548  0.5680
+
+query: 'Ronin says target statement due soon'
+fused  dense  sparse  title                                                             
+-----  -----  ------  ------------------------------------------------------------------
+1.197  0.343  0.340   Ronin says target statement due soon                              
+0.619  0.278  0.189   Possible boycott at Target stores due to opposition of holiday ...
+0.465  0.323    -     UPDATE 2-Coolbrands shares melt as guidance disappoints           
+0.464  0.322    -     Nortel again delays earnings restatements                         
+0.460    -    0.251   Australia 's Ronin Confirms Approach From Another Party           
+
+who found the fused top 10 (300 queries):
+  both         83.7%
+  sparse only  8.3%
+  dense only   8.0%
+
+saved results/02_hybrid_scores_and_weights.json
