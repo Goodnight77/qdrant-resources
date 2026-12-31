@@ -1,0 +1,5 @@
+qdrant_storage/
+data/*
+!data/.gitkeep
+__pycache__/
+.venv/

@@ -1,0 +1,36 @@
+before = Qdrant 1.20.2 (http://127.0.0.1:6333)
+after  = Qdrant 1.21.0 (http://127.0.0.1:7333)
+corpus: 118,601 news articles
+repeat 1: ('before', None, None) built in 11.6 s
+repeat 1: ('after', 'hnsw', 'medium') built in 11.8 s
+repeat 1: ('after', 'hnsw', 'xhigh') built in 50.8 s
+repeat 1: ('after', 'auto', 'low') built in 2.5 s
+repeat 1: ('after', 'auto', 'medium') built in 3.4 s
+repeat 1: ('after', 'auto', 'high') built in 6.8 s
+repeat 1: ('after', 'auto', 'xhigh') built in 13.4 s
+repeat 2: ('before', None, None) built in 11.2 s
+repeat 2: ('after', 'hnsw', 'medium') built in 11.3 s
+repeat 2: ('after', 'hnsw', 'xhigh') built in 48.3 s
+repeat 2: ('after', 'auto', 'low') built in 2.5 s
+repeat 2: ('after', 'auto', 'medium') built in 3.6 s
+repeat 2: ('after', 'auto', 'high') built in 6.9 s
+repeat 2: ('after', 'auto', 'xhigh') built in 13.3 s
+repeat 3: ('before', None, None) built in 12.3 s
+repeat 3: ('after', 'hnsw', 'medium') built in 11.7 s
+repeat 3: ('after', 'hnsw', 'xhigh') built in 53.5 s
+repeat 3: ('after', 'auto', 'low') built in 2.4 s
+repeat 3: ('after', 'auto', 'medium') built in 3.5 s
+repeat 3: ('after', 'auto', 'high') built in 6.7 s
+repeat 3: ('after', 'auto', 'xhigh') built in 13.5 s
+
+server  builder  effort  build s  recall@10 ef=32  recall@10 ef=64  recall@10 ef=128  p50 ms ef=32  p50 ms ef=64  p50 ms ef=128
+------  -------  ------  -------  ---------------  ---------------  ----------------  ------------  ------------  -------------
+before  classic  -       11.6     0.9537           0.9763           0.9867            1.25          1.34          1.51         
+after   classic  medium  11.7     0.9553           0.9783           0.9887            1.23          1.31          1.44         
+after   classic  xhigh   50.8     0.9668           0.9867           0.9946            1.28          1.38          1.58         
+after   pipnn    low     2.5      0.9248           0.9642           0.9806            1.23          1.29          1.46         
+after   pipnn    medium  3.5      0.9518           0.9746           0.9870            1.23          1.34          1.50         
+after   pipnn    high    6.8      0.9590           0.9790           0.9926            1.27          1.36          1.63         
+after   pipnn    xhigh   13.4     0.9706           0.9860           0.9946            1.27          1.42          1.58         
+
+saved results/01_pipnn_indexing_effort.json

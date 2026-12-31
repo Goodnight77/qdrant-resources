@@ -1,0 +1,20 @@
+after = Qdrant 1.21.0 (http://127.0.0.1:7333)
+corpus: 118,601 news articles
+originals cold: 8 segments
+originals cached: 8 segments
+
+(the server only counts reads of originals that live on disk)
+originals  strategy    oversampling  originals read  recall@10  p50 ms  p95 ms
+---------  ----------  ------------  --------------  ---------  ------  ------
+cold       by_segment  -             70              0.9970     0.61    0.74  
+cold       auto        -             10              0.8058     0.68    0.80  
+cold       auto        2.0           20              0.9616     0.75    0.91  
+cold       auto        4.0           40              0.9938     0.79    0.98  
+cold       auto        8.0           80              0.9970     0.86    1.07  
+cached     by_segment  -             -               0.9932     0.59    0.69  
+cached     auto        -             -               0.9916     0.60    0.73  
+cached     auto        2.0           -               0.9940     0.60    0.69  
+cached     auto        4.0           -               0.9952     0.59    0.69  
+cached     auto        8.0           -               0.9954     0.60    0.72  
+
+saved results/04_rescoring_strategy.json

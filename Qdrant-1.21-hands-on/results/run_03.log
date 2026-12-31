@@ -1,0 +1,14 @@
+after = Qdrant 1.21.0 (http://127.0.0.1:7333)
+corpus: 118,601 news articles
+400 long queries, 182 terms each (median), max 898
+
+max_sparse_dims  query weight  kept of exact top 10  on topic  p50 ms  p95 ms  p99 ms
+---------------  ------------  --------------------  --------  ------  ------  ------
+off (exact)      1.00          1.000                 0.815     1.09    1.52    1.82  
+128              0.80          0.786                 0.824     0.52    0.88    0.94  
+64               0.51          0.624                 0.816     0.27    0.32    0.36  
+32               0.31          0.517                 0.806     0.20    0.22    0.23  
+16               0.18          0.443                 0.784     0.17    0.19    0.20  
+8                0.11          0.365                 0.763     0.16    0.18    0.18  
+
+saved results/03_max_sparse_dims.json

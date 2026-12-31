@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "date": "2026-12-27T09:15:31+00:00",
+  "qdrant_after": "1.21.0",
+  "qdrant_client": "1.21.0",
+  "cpu_count": 2,
+  "machine": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39"
+ },
+ "n_points": 118601,
+ "n_queries_tune": 1000,
+ "n_queries_test": 1000,
+ "prefetch_limit": 50,
+ "best_dense_weight": 0.5,
+ "rows": [
+  {
+   "method": "dense only",
+   "mrr_at_10": 0.28555515873015874,
+   "hit_at_10": 0.504
+  },
+  {
+   "method": "sparse only",
+   "mrr_at_10": 0.3072912698412698,
+   "hit_at_10": 0.52
+  },
+  {
+   "method": "RRF",
+   "mrr_at_10": 0.3305440476190476,
+   "hit_at_10": 0.56
+  },
+  {
+   "method": "DBSF, no weights",
+   "mrr_at_10": 0.35480079365079364,
+   "hit_at_10": 0.568
+  }
+ ],
+ "sweep": [
+  {
+   "dense_weight": 0.0,
+   "mrr_tune": 0.29857936507936506,
+   "mrr_test": 0.3074579365079365
+  },
+  {
+   "dense_weight": 0.1,
+   "mrr_tune": 0.3082543650793651,
+   "mrr_test": 0.3230452380952381
+  },
+  {
+   "dense_weight": 0.2,
+   "mrr_tune": 0.32196071428571427,
+   "mrr_test": 0.33803253968253966
+  },
+  {
+   "dense_weight": 0.3,
+   "mrr_tune": 0.3318460317460317,
+   "mrr_test": 0.3474892857142857
+  },
+  {
+   "dense_weight": 0.4,
+   "mrr_tune": 0.33612103174603175,
+   "mrr_test": 0.3515912698412698
+  },
+  {
+   "dense_weight": 0.5,
+   "mrr_tune": 0.3421722222222222,
+   "mrr_test": 0.35480079365079364
+  },
+  {
+   "dense_weight": 0.6,
+   "mrr_tune": 0.3343003968253968,
+   "mrr_test": 0.34773134920634924
+  },
+  {
+   "dense_weight": 0.7,
+   "mrr_tune": 0.32818253968253963,
+   "mrr_test": 0.33300793650793653
+  },
+  {
+   "dense_weight": 0.8,
+   "mrr_tune": 0.3207785714285714,
+   "mrr_test": 0.3177535714285714
+  },
+  {
+   "dense_weight": 0.9,
+   "mrr_tune": 0.3061634920634921,
+   "mrr_test": 0.29938333333333333
+  },
+  {
+   "dense_weight": 1.0,
+   "mrr_tune": 0.28942301587301583,
+   "mrr_test": 0.28555515873015874
+  }
+ ],
+ "example": {
+  "query": "Ronin says target statement due soon",
+  "top": [
+   {
+    "id": 45497,
+    "title": "Ronin says target statement due soon",
+    "score": 1.1970823,
+    "dense": 0.3434222,
+    "sparse": 0.34049326
+   },
+   {
+    "id": 107365,
+    "title": "Possible boycott at Target stores due to opposition of holiday ...",
+    "score": 0.618747,
+    "dense": 0.27758998,
+    "sparse": 0.18852267
+   },
+   {
+    "id": 17017,
+    "title": "UPDATE 2-Coolbrands shares melt as guidance disappoints",
+    "score": 0.46493095,
+    "dense": 0.3225463,
+    "sparse": null
+   },
+   {
+    "id": 74043,
+    "title": "Nortel again delays earnings restatements",
+    "score": 0.46355075,
+    "dense": 0.3221864,
+    "sparse": null
+   },
+   {
+    "id": 40162,
+    "title": "Australia 's Ronin Confirms Approach From Another Party",
+    "score": 0.45994154,
+    "dense": null,
+    "sparse": 0.25088218
+   }
+  ]
+ },
+ "found_by": {
+  "both": 0.8373333333333334,
+  "sparse only": 0.083,
+  "dense only": 0.07966666666666666
+ }
+}

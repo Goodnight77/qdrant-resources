@@ -1,0 +1,108 @@
+{
+ "meta": {
+  "date": "2026-12-27T09:04:56+00:00",
+  "qdrant_after": "1.21.0",
+  "qdrant_client": "1.21.0",
+  "cpu_count": 2,
+  "machine": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39"
+ },
+ "n_points": 118101,
+ "dim": 256,
+ "segments": {
+  "cold": 8,
+  "cached": 8
+ },
+ "n_queries": 500,
+ "rows": [
+  {
+   "originals": "cold",
+   "strategy": "by_segment",
+   "oversampling": null,
+   "originals_read_per_query": 70.0,
+   "recall_at_10": 0.997,
+   "p50_ms": 0.605053,
+   "p95_ms": 0.73641915
+  },
+  {
+   "originals": "cold",
+   "strategy": "auto",
+   "oversampling": null,
+   "originals_read_per_query": 10.0,
+   "recall_at_10": 0.8058,
+   "p50_ms": 0.680037,
+   "p95_ms": 0.7974669999999999
+  },
+  {
+   "originals": "cold",
+   "strategy": "auto",
+   "oversampling": 2.0,
+   "originals_read_per_query": 20.0,
+   "recall_at_10": 0.9616,
+   "p50_ms": 0.7465425000000001,
+   "p95_ms": 0.9108000499999998
+  },
+  {
+   "originals": "cold",
+   "strategy": "auto",
+   "oversampling": 4.0,
+   "originals_read_per_query": 40.0,
+   "recall_at_10": 0.9938,
+   "p50_ms": 0.7899054999999999,
+   "p95_ms": 0.9773801
+  },
+  {
+   "originals": "cold",
+   "strategy": "auto",
+   "oversampling": 8.0,
+   "originals_read_per_query": 80.0,
+   "recall_at_10": 0.997,
+   "p50_ms": 0.862704,
+   "p95_ms": 1.0683023499999997
+  },
+  {
+   "originals": "cached",
+   "strategy": "by_segment",
+   "oversampling": null,
+   "originals_read_per_query": 0.0,
+   "recall_at_10": 0.9932000000000001,
+   "p50_ms": 0.592495,
+   "p95_ms": 0.688748
+  },
+  {
+   "originals": "cached",
+   "strategy": "auto",
+   "oversampling": null,
+   "originals_read_per_query": 0.0,
+   "recall_at_10": 0.9915999999999999,
+   "p50_ms": 0.6043475,
+   "p95_ms": 0.7268046
+  },
+  {
+   "originals": "cached",
+   "strategy": "auto",
+   "oversampling": 2.0,
+   "originals_read_per_query": 0.0,
+   "recall_at_10": 0.994,
+   "p50_ms": 0.5953535,
+   "p95_ms": 0.6921231499999999
+  },
+  {
+   "originals": "cached",
+   "strategy": "auto",
+   "oversampling": 4.0,
+   "originals_read_per_query": 0.0,
+   "recall_at_10": 0.9952000000000001,
+   "p50_ms": 0.589426,
+   "p95_ms": 0.6946857999999999
+  },
+  {
+   "originals": "cached",
+   "strategy": "auto",
+   "oversampling": 8.0,
+   "originals_read_per_query": 0.0,
+   "recall_at_10": 0.9954,
+   "p50_ms": 0.6042745,
+   "p95_ms": 0.7248494499999997
+  }
+ ]
+}

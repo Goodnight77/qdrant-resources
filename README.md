@@ -59,7 +59,8 @@ New to Qdrant? Here's how to get started:
 11. **Hybrid search in Go?** Try [bm25-go-hybrid](bm25-go-hybrid/) - **✅ Ready!**
 12. **Exploring Qdrant 1.20?** Run the [Qdrant 1.20 hands-on demos](Qdrant-1.20-hands-on/) - **✅ Ready!**
 13. **What changed in 1.20.1 and 1.20.2?** Compare both versions side by side in the [Qdrant 1.20.2 hands-on](Qdrant-1.20.2-hands-on/) - **✅ Ready!**
-14. **Using Haystack?** Plug Qdrant Cloud into a pipeline with [Haystack + Qdrant](haystack-qdrant/) - **✅ Ready!**
+14. **What is new in 1.21?** Measure PiPNN, hybrid prefetch scores, `max_sparse_dims` and per-shard rescoring in the [Qdrant 1.21 hands-on](Qdrant-1.21-hands-on/) - **✅ Ready!**
+15. **Using Haystack?** Plug Qdrant Cloud into a pipeline with [Haystack + Qdrant](haystack-qdrant/) - **✅ Ready!**
 
 <hr>
 
@@ -83,6 +84,7 @@ New to Qdrant? Here's how to get started:
 - **[Qdrant 1.19 Hands-On](Qdrant-1.19-hands-on/)** - Runnable demos for Turbo4, memory tiers, prefix matching, and parallel scrolling
 - **[Qdrant 1.20 Hands-On](Qdrant-1.20-hands-on/)** - Runnable demos for BM25 on full-text indexes, the code tokenizer, per-element nested indexes, and turbo16/turbo8
 - **[Qdrant 1.20.2 Hands-On](Qdrant-1.20.2-hands-on/)** - 1.20.1 and 1.20.2 running side by side, so every demo compares before vs after
+- **[Qdrant 1.21 Hands-On](Qdrant-1.21-hands-on/)** - 1.20.2 and 1.21.0 side by side: PiPNN + `indexing_effort`, prefetch scores, weighted DBSF, `max_sparse_dims`, `rescoring_strategy`
 - **[Haystack + Qdrant](haystack-qdrant/)** - Qdrant Cloud integration with semantic retrieval and metadata filtering
 - **[FastEmbed Cloud Inference](FastEmbed-Cloud-Inference/)** - Embedding models alongside Qdrant with no external API calls: FastEmbed, a local sidecar, and Qdrant Cloud's built-in inference, benchmarked on real data
 
@@ -104,6 +106,7 @@ New to Qdrant? Here's how to get started:
 | ✅ | **[Qdrant 1.19 Hands-On](Qdrant-1.19-hands-on/)** | Runnable examples for the Qdrant 1.19 release | Turbo4, memory tiers, prefix filters, parallel scrolling |
 | ✅ | **[Qdrant 1.20 Hands-On](Qdrant-1.20-hands-on/)** | Runnable examples for the Qdrant 1.20 release | BM25 without sparse vectors, code tokenizer, per-element indexes, turbo16/turbo8 |
 | ✅ | **[Qdrant 1.20.2 Hands-On](Qdrant-1.20.2-hands-on/)** | Before/after demos for the 1.20.1 and 1.20.2 patch releases | Two Qdrant versions side by side, one command per demo |
+| ✅ | **[Qdrant 1.21 Hands-On](Qdrant-1.21-hands-on/)** | Measured demos for the 1.21 features | Two Qdrant versions side by side, one command per demo |
 | ✅ | **[Multitenancy Playbook](Multitenancy-Playbook/)** | Shared tenant indexing, tiered shards, and per-tenant IDF in Qdrant 1.19 | Docker benchmarks of latency and recall, BM25/IDF ranking comparisons, decision framework |
 | ✅ | **[FastEmbed Cloud Inference](FastEmbed-Cloud-Inference/)** | CPU/GPU/Qdrant Cloud embedding benchmarks on real data, no external API calls | Real-data indexing throughput, query latency, retrieval quality (hit-rate@10, MRR@10) across three deployment patterns |
 | ✅ | **[ACORN vs Filtered HNSW](ACORN-HNSW/)** | Benchmark of Qdrant 1.16's ACORN search against vanilla filtered HNSW across filter selectivity from 0.1% to 90% | Recall@10 and latency vs selectivity, `hnsw_ef` sweep, charts from raw results |

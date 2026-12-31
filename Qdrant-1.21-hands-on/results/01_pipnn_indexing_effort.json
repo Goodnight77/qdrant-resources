@@ -1,0 +1,221 @@
+{
+ "meta": {
+  "date": "2026-12-27T09:13:05+00:00",
+  "qdrant_before": "1.20.2",
+  "qdrant_after": "1.21.0",
+  "qdrant_client": "1.21.0",
+  "cpu_count": 2,
+  "machine": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39"
+ },
+ "n_points": 118101,
+ "dim": 256,
+ "m": 16,
+ "k": 10,
+ "n_queries": 500,
+ "repeats": 3,
+ "rows": [
+  {
+   "server": "before",
+   "builder": "classic",
+   "indexing_algorithm": null,
+   "indexing_effort": null,
+   "build_s": 11.623293089000072,
+   "build_s_all": [
+    11.623293089000072,
+    11.230381710000074,
+    12.25454675400033
+   ],
+   "search": [
+    {
+     "hnsw_ef": 32,
+     "recall_at_10": 0.9537333333333334,
+     "p50_ms": 1.2503645000379038
+    },
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.9762666666666667,
+     "p50_ms": 1.3411040001756191
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.9867333333333335,
+     "p50_ms": 1.5065090001371573
+    }
+   ]
+  },
+  {
+   "server": "after",
+   "builder": "classic",
+   "indexing_algorithm": "hnsw",
+   "indexing_effort": "medium",
+   "build_s": 11.703271793999647,
+   "build_s_all": [
+    11.794200313000147,
+    11.332543169000019,
+    11.703271793999647
+   ],
+   "search": [
+    {
+     "hnsw_ef": 32,
+     "recall_at_10": 0.9553333333333334,
+     "p50_ms": 1.2323785001626675
+    },
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.9782666666666667,
+     "p50_ms": 1.3055740000709193
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.9887333333333332,
+     "p50_ms": 1.4436839999234508
+    }
+   ]
+  },
+  {
+   "server": "after",
+   "builder": "classic",
+   "indexing_algorithm": "hnsw",
+   "indexing_effort": "xhigh",
+   "build_s": 50.764882295999996,
+   "build_s_all": [
+    50.764882295999996,
+    48.294855063999876,
+    53.46269917900008
+   ],
+   "search": [
+    {
+     "hnsw_ef": 32,
+     "recall_at_10": 0.9668000000000001,
+     "p50_ms": 1.28072250004152
+    },
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.9866666666666668,
+     "p50_ms": 1.3790524999421905
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.9946,
+     "p50_ms": 1.5802290001829533
+    }
+   ]
+  },
+  {
+   "server": "after",
+   "builder": "pipnn",
+   "indexing_algorithm": "auto",
+   "indexing_effort": "low",
+   "build_s": 2.4854265130002204,
+   "build_s_all": [
+    2.526394853000056,
+    2.4854265130002204,
+    2.4419219199999134
+   ],
+   "search": [
+    {
+     "hnsw_ef": 32,
+     "recall_at_10": 0.9248,
+     "p50_ms": 1.2347489998774108
+    },
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.9642000000000001,
+     "p50_ms": 1.2897869999051181
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.9806,
+     "p50_ms": 1.4632289999099157
+    }
+   ]
+  },
+  {
+   "server": "after",
+   "builder": "pipnn",
+   "indexing_algorithm": "auto",
+   "indexing_effort": "medium",
+   "build_s": 3.479575192000084,
+   "build_s_all": [
+    3.4224823459999243,
+    3.5556025460000455,
+    3.479575192000084
+   ],
+   "search": [
+    {
+     "hnsw_ef": 32,
+     "recall_at_10": 0.9518000000000001,
+     "p50_ms": 1.2326904998190003
+    },
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.9746,
+     "p50_ms": 1.3432590001229983
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.987,
+     "p50_ms": 1.500589499983107
+    }
+   ]
+  },
+  {
+   "server": "after",
+   "builder": "pipnn",
+   "indexing_algorithm": "auto",
+   "indexing_effort": "high",
+   "build_s": 6.794228559000203,
+   "build_s_all": [
+    6.794228559000203,
+    6.895749533000071,
+    6.742154859000038
+   ],
+   "search": [
+    {
+     "hnsw_ef": 32,
+     "recall_at_10": 0.959,
+     "p50_ms": 1.2657144998229342
+    },
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.979,
+     "p50_ms": 1.356535500008249
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.9926,
+     "p50_ms": 1.6266690001884854
+    }
+   ]
+  },
+  {
+   "server": "after",
+   "builder": "pipnn",
+   "indexing_algorithm": "auto",
+   "indexing_effort": "xhigh",
+   "build_s": 13.395586561000073,
+   "build_s_all": [
+    13.395586561000073,
+    13.341325321000113,
+    13.525368228999923
+   ],
+   "search": [
+    {
+     "hnsw_ef": 32,
+     "recall_at_10": 0.9705999999999998,
+     "p50_ms": 1.2690869998550625
+    },
+    {
+     "hnsw_ef": 64,
+     "recall_at_10": 0.9860000000000001,
+     "p50_ms": 1.418080500116048
+    },
+    {
+     "hnsw_ef": 128,
+     "recall_at_10": 0.9946,
+     "p50_ms": 1.5752889999021136
+    }
+   ]
+  }
+ ]
+}
